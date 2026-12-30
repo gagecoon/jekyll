@@ -3,7 +3,7 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "destination": "https://mit.edu",
+      "destination": "https://sites.mit.edu/gagecoon/",
       "permanent": true
     }
   ]
