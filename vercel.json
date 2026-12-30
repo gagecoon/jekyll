@@ -1,0 +1,10 @@
+{
+  "$schema": "https://vercel.sh",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://sites.mit.edu/gagecoon/",
+      "permanent": true
+    }
+  ]
+}
